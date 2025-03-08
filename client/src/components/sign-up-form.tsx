@@ -5,10 +5,26 @@ import { Label } from "@/components/ui/label";
 import { cn } from "@/lib/utils";
 import UserTypeCard from "@/components/user-type-card";
 import { useSignUp, useClerk } from "@clerk/clerk-react";
+import {
+  InputOTP,
+  InputOTPGroup,
+  InputOTPSlot,
+} from "@/components/ui/input-otp"
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuLabel,
+  DropdownMenuRadioGroup,
+  DropdownMenuRadioItem,
+  DropdownMenuSeparator,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu"
 
 const SignUpForm = () => {
   const [step, setStep] = useState(1);
   const [role, setRole] = useState("");
+  const [value, setValue] = React.useState("")
+
   const [studentData, setStudentData] = useState({
     name: "",
     studentId: "",
@@ -249,22 +265,30 @@ const SignUpForm = () => {
 
       {step === 3 && (
         <div className="flex flex-col gap-4">
-          <div className="flex flex-col items-center gap-2 text-center">
-            <h1 className="text-2xl font-bold">Review and Submit</h1>
+          <div className="flex flex-col gap-2 text-start">
+            <h1 className="text-2xl font-bold">Verify Your Account</h1>
             <p className="text-sm text-muted-foreground">
-              Verify your details before submission
+              Enter the one-time password sent to your email to verify your account details.
             </p>
           </div>
-          <div>
-            <pre className="bg-muted p-3 rounded">
-              {JSON.stringify(
-                role === "student"
-                  ? { role, ...studentData }
-                  : { role, ...teacherData },
-                null,
-                2
+          <div className="space-y-2 flex flex-col items-start gap-2">
+            <InputOTP maxLength={6} value={value} onChange={(value) => setValue(value)}>
+              <InputOTPGroup>
+                <InputOTPSlot index={0} />
+                <InputOTPSlot index={1} />
+                <InputOTPSlot index={2} />
+                <InputOTPSlot index={3} />
+                <InputOTPSlot index={4} />
+                <InputOTPSlot index={5} />
+              </InputOTPGroup>
+            </InputOTP>
+            <div className="text-start text-sm">
+              {value === "" ? (
+                <>Enter your one-time password.</>
+              ) : (
+                <>You entered: {value}</>
               )}
-            </pre>
+            </div>
           </div>
           <div className="flex justify-between">
             <Button type="button" variant="outline" onClick={handleBack}>
