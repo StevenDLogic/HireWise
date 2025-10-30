@@ -521,7 +521,7 @@ export default function ManageCourse() {
               <Breadcrumb>
                 <BreadcrumbList>
                   <BreadcrumbItem>
-                    <BreadcrumbLink href="/dashboard">ConnectX</BreadcrumbLink>
+                    <BreadcrumbLink href="/dashboard">HireWise</BreadcrumbLink>
                   </BreadcrumbItem>
                   <BreadcrumbSeparator />
                   <BreadcrumbItem>
@@ -550,7 +550,7 @@ export default function ManageCourse() {
             <Breadcrumb>
               <BreadcrumbList>
                 <BreadcrumbItem className="hidden md:block">
-                  <BreadcrumbLink href="/dashboard">ConnectX</BreadcrumbLink>
+                  <BreadcrumbLink href="/dashboard">HireWise</BreadcrumbLink>
                 </BreadcrumbItem>
                 <BreadcrumbSeparator className="hidden md:block" />
                 <BreadcrumbItem>

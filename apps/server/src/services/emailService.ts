@@ -31,7 +31,7 @@ const buildTransporter = () => {
   const port = process.env.SMTP_PORT ? Number(process.env.SMTP_PORT) : undefined;
   const user = process.env.SMTP_USER;
   const pass = process.env.SMTP_PASS;
-  const from = process.env.SMTP_FROM || user || "no-reply@connectx";
+  const from = process.env.SMTP_FROM || user || "no-reply@HireWise";
 
   const isConfigured = Boolean(host && port && from);
 
@@ -129,7 +129,7 @@ const sendEmail = async (options: { subject: string; html: string; recipients: R
     return;
   }
 
-  const fromAddress = process.env.SMTP_FROM || process.env.SMTP_USER || "no-reply@connectx";
+  const fromAddress = process.env.SMTP_FROM || process.env.SMTP_USER || "no-reply@hirewise";
 
   await transporter.sendMail({
     from: fromAddress,
@@ -156,7 +156,7 @@ export const notifyAnnouncementCreated = async (announcement: {
     });
 
     await sendEmail({
-      subject: `[ConnectX] New Announcement: ${announcement.title}`,
+      subject: `[HireWise] New Announcement: ${announcement.title}`, 
       html,
       recipients,
     });
@@ -187,7 +187,7 @@ export const notifyTaskCreated = async (task: {
     });
 
     await sendEmail({
-      subject: `[ConnectX] New Task: ${task.title}`,
+      subject: `[HireWise] New Task: ${task.title}`, 
       html,
       recipients,
     });
@@ -228,11 +228,11 @@ export const notifyCourseChange = async ({ course, action, module, lesson, perfo
     });
 
     const subjectMap: Record<CourseNotificationMeta["action"], string> = {
-      "course-created": `[ConnectX] New Course: ${course.title}`,
-      "course-updated": `[ConnectX] Course Updated: ${course.title}`,
-      "module-added": `[ConnectX] New Module in ${course.title}`,
-      "lesson-added": `[ConnectX] New Lesson in ${course.title}`,
-      "lesson-updated": `[ConnectX] Lesson Updated in ${course.title}`,
+      "course-created": `[HireWise] New Course: ${course.title}`,
+      "course-updated": `[HireWise] Course Updated: ${course.title}`,
+      "module-added": `[HireWise] New Module in ${course.title}`,
+      "lesson-added": `[HireWise] New Lesson in ${course.title}`,
+      "lesson-updated": `[HireWise] Lesson Updated in ${course.title}`,
     };
 
     await sendEmail({

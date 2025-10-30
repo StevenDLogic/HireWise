@@ -23,7 +23,7 @@ def get_field_types(collection, sample_size=100):
 
 def main():
     # Read the MongoDB Atlas connection string from environment
-    uri = "mongodb+srv://harshjadhavcodes:Q3b11kzsGPMvfihJ@connectx.awqtw.mongodb.net/"
+    uri = "mongodb+srv://harshjadhavcodes:Q3b11kzsGPMvfihJ@hirewise.awqtw.mongodb.net/"
     if not uri:
         print("Error: Please set the DATABASE_URL environment variable to your connection string.")
         return

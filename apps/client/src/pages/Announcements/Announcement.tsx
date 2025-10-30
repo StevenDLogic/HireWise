@@ -96,7 +96,7 @@ export default function Announcement() {
               <BreadcrumbList>
                 <BreadcrumbItem className="hidden md:block">
                   <BreadcrumbLink href="/dashboard">
-                    ConnectX
+                    HireWise
                   </BreadcrumbLink>
                 </BreadcrumbItem>
                 <BreadcrumbSeparator className="hidden md:block" />
@@ -112,7 +112,7 @@ export default function Announcement() {
           <div className="mb-2 mt-2">
             <h1 className="text-2xl font-semibold tracking-tight">Announcements</h1>
             <p className="text-sm text-muted-foreground">
-              Stay updated with the latest news and updates from ConnectX.
+              Stay updated with the latest news and updates from HireWise.
             </p>
           </div>
           

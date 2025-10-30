@@ -34,7 +34,7 @@ const buildTransporter = () => {
     const port = process.env.SMTP_PORT ? Number(process.env.SMTP_PORT) : undefined;
     const user = process.env.SMTP_USER;
     const pass = process.env.SMTP_PASS;
-    const from = process.env.SMTP_FROM || user || "no-reply@connectx";
+    const from = process.env.SMTP_FROM || user || "no-reply@HireWise";
     const isConfigured = Boolean(host && port && from);
     if (!isConfigured) {
         return null;
@@ -112,7 +112,7 @@ const sendEmail = (options) => __awaiter(void 0, void 0, void 0, function* () {
         console.warn(`Skipped email delivery for subject "${subject}" because no recipients were resolved.`);
         return;
     }
-    const fromAddress = process.env.SMTP_FROM || process.env.SMTP_USER || "no-reply@connectx";
+    const fromAddress = process.env.SMTP_FROM || process.env.SMTP_USER || "no-reply@HireWise";
     yield transporter.sendMail({
         from: fromAddress,
         to: fromAddress,
@@ -129,7 +129,7 @@ const notifyAnnouncementCreated = (announcement) => __awaiter(void 0, void 0, vo
             ctaUrl: `${resolveAppBaseUrl()}/announcements`,
         });
         yield sendEmail({
-            subject: `[ConnectX] New Announcement: ${announcement.title}`,
+            subject: `[HireWise] New Announcement: ${announcement.title}`,
             html,
             recipients,
         });
@@ -150,7 +150,7 @@ const notifyTaskCreated = (task) => __awaiter(void 0, void 0, void 0, function* 
             ctaUrl: `${resolveAppBaseUrl()}/tasks`,
         });
         yield sendEmail({
-            subject: `[ConnectX] New Task: ${task.title}`,
+            subject: `[HireWise] New Task: ${task.title}`,
             html,
             recipients,
         });
@@ -182,11 +182,11 @@ const notifyCourseChange = (_a) => __awaiter(void 0, [_a], void 0, function* ({ 
             ctaUrl: `${resolveAppBaseUrl()}/courses/${course._id}`,
         });
         const subjectMap = {
-            "course-created": `[ConnectX] New Course: ${course.title}`,
-            "course-updated": `[ConnectX] Course Updated: ${course.title}`,
-            "module-added": `[ConnectX] New Module in ${course.title}`,
-            "lesson-added": `[ConnectX] New Lesson in ${course.title}`,
-            "lesson-updated": `[ConnectX] Lesson Updated in ${course.title}`,
+            "course-created": `[HireWise] New Course: ${course.title}`,
+            "course-updated": `[HireWise] Course Updated: ${course.title}`,
+            "module-added": `[HireWise] New Module in ${course.title}`,
+            "lesson-added": `[HireWise] New Lesson in ${course.title}`,
+            "lesson-updated": `[HireWise] Lesson Updated in ${course.title}`,
         };
         yield sendEmail({
             subject: subjectMap[action],

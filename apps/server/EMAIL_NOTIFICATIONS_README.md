@@ -1,12 +1,12 @@
 # Email Notification Setup Guide
 
-This guide walks you through configuring and validating the new ConnectX notification pipeline that emails students when teachers post announcements, publish tasks, or update course content.
+This guide walks you through configuring and validating the new HireWise notification pipeline that emails students when teachers post announcements, publish tasks, or update course content.
 
 ---
 
 ## 1. Overview
 
-ConnectX now emits notifications for four teacher-driven events:
+HireWise now emits notifications for four teacher-driven events:
 
 1. **Announcements** – every new announcement dispatches an email to all students.
 2. **Tasks** – new tasks email only the targeted year/division (if provided).

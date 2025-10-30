@@ -215,7 +215,7 @@ mongoose.connect(DATABASE_URL)
     console.log('Database connected');
     server.listen(port, () => {
       console.log(`Server is running on port ${port}`);
-      startKeepAlive('https://connectx-node-backend.onrender.com');
+      startKeepAlive('https://hirewise-node-backend.onrender.com');
     });
   })
   .catch((error) => {

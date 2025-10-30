@@ -12,7 +12,7 @@ export default defineConfig({
   server: {
     proxy: {
       '/pyapi': {
-        target: 'https://connectx-python-backend.onrender.com',
+        target: 'https://hirewise-python-backend.onrender.com',
         changeOrigin: true,
         rewrite: (path) => path.replace(/^\/pyapi/, '')  // Fix this line
       }

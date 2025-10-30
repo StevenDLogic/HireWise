@@ -217,7 +217,7 @@ export default function AiChat() {
                   <Sparkles className="h-5 w-5 text-primary" />
                 </div>
                 <div>
-                  <h1 className="text-xl font-semibold">ConnectX AI Assistant</h1>
+                  <h1 className="text-xl font-semibold">HireWise AI Assistant</h1>
                   <p className="text-sm text-muted-foreground">
                     Powered by advanced AI models to help you succeed
                   </p>
@@ -271,7 +271,7 @@ export default function AiChat() {
                           "You"
                         ) : (
                           <span className="flex items-center gap-1">
-                            ConnectX AI <Zap className="h-3 w-3 text-yellow-500" />
+                            HireWise AI <Zap className="h-3 w-3 text-yellow-500" />
                           </span>
                         )}
                       </div>
@@ -306,7 +306,7 @@ export default function AiChat() {
                   <div className="max-w-[80%] rounded-lg p-3 bg-card border shadow-sm">
                     <div className="flex flex-col">
                       <div className="text-xs font-medium mb-1 flex items-center gap-1">
-                        ConnectX AI <Zap className="h-3 w-3 text-yellow-500" />
+                        HireWise AI <Zap className="h-3 w-3 text-yellow-500" />
                       </div>
                       <div className="flex space-x-2 items-center">
                         <div className="h-2 w-2 bg-primary rounded-full animate-bounce [animation-delay:-0.3s]"></div>
@@ -329,7 +329,7 @@ export default function AiChat() {
                   <div className="max-w-[80%] rounded-lg p-3 bg-card border shadow-sm">
                     <div className="flex flex-col">
                       <div className="text-xs font-medium mb-1 flex items-center gap-1">
-                        ConnectX AI <Zap className="h-3 w-3 text-yellow-500" />
+                        HireWise AI <Zap className="h-3 w-3 text-yellow-500" />
                       </div>
                       <div className="whitespace-pre-wrap text-sm">{typingText}</div>
                       <div className="mt-1 text-xs opacity-70 text-right">

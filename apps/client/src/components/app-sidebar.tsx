@@ -123,7 +123,7 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
     },
     teams: [
       {
-        name: "ConnectX",
+        name: "HireWise",
         logo: GalleryVerticalEnd,
         plan: "",
       },

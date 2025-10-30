@@ -84,12 +84,12 @@ const renderBaseTemplate = ({ headline, title, introLines, highlightLabel, highl
                   ${renderDetails(details)}
                   ${renderCTA(cta)}
                   <p style="margin-top: 32px; font-size: 13px; color: rgba(15, 23, 42, 0.55); line-height: 1.6;">
-                    ${footerNote || "You are receiving this update because you are part of the ConnectX learning community."}
+                    ${footerNote || "You are receiving this update because you are part of the HireWise learning community."}
                   </p>
                 </td>
               </tr>
             </table>
-            <p style="margin-top: 24px; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: rgba(226, 232, 240, 0.85); font-weight: 500;">ConnectX • Crafted for modern learning</p>
+            <p style="margin-top: 24px; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: rgba(226, 232, 240, 0.85); font-weight: 500;">HireWise • Crafted for modern learning</p>
           </td>
         </tr>
       </table>
@@ -110,11 +110,11 @@ const buildAnnouncementEmail = (options) => {
         announcement.date ? { label: "Date", value: announcement.date } : null,
     ];
     return renderBaseTemplate({
-        headline: "ConnectX Announcement",
+        headline: "HireWise Announcement",
         title: announcement.title,
         introLines,
         highlightLabel: "Announced By",
-        highlightValue: announcement.author || "ConnectX Team",
+        highlightValue: announcement.author || "HireWise Team",
         details,
         cta: { text: "View Announcement", url: ctaUrl },
         preheader: announcement.content.slice(0, 120),
@@ -136,7 +136,7 @@ const buildTaskEmail = (options) => {
         task.assignedDivision ? { label: "Division", value: task.assignedDivision } : null,
     ];
     return renderBaseTemplate({
-        headline: "ConnectX Task Update",
+        headline: "HireWise Task Update",
         title: task.title,
         introLines,
         highlightLabel: "Subject",
@@ -202,7 +202,7 @@ const buildCourseEmail = (options) => {
         },
     };
     return renderBaseTemplate({
-        headline: "ConnectX Course Update",
+        headline: "HireWise Course Update",
         title: course.title,
         introLines,
         highlightLabel: highlightMap[action].label,

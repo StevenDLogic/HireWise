@@ -1,5 +1,5 @@
 {
-  "name": "connectx-turbo",
+  "name": "hirewise-turbo",
   "private": true,
   "scripts": {
     "build": "turbo run build",

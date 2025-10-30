@@ -68,7 +68,7 @@ const momentumStats: Stat[] = [
 const testimonials: Testimonial[] = [
   {
     quote:
-      "ConnectX turned our mentorship program into a living, breathing community. The clarity and cadence we needed was finally here.",
+      "HireWise turned our mentorship program into a living, breathing community. The clarity and cadence we needed was finally here.",
     author: "Aditi Sharma",
     role: "Program Director, Horizon Labs",
   },
@@ -166,7 +166,7 @@ const Home: React.FC = () => {
                   </div>
                 </div>
                 <p className="text-sm text-muted-foreground">
-                  Everything in ConnectX is crafted for calm focus. No clutter, just the signals you need to
+                  Everything in HireWise is crafted for calm focus. No clutter, just the signals you need to
                   keep humans thriving together.
                 </p>
               </CardContent>
@@ -177,7 +177,7 @@ const Home: React.FC = () => {
         <section className="flex flex-col gap-10">
           <div className="flex flex-col gap-3 text-center">
             <Badge variant="outline" className="mx-auto rounded-full border-primary/30 bg-primary/5 px-4 py-1">
-              Why teams choose ConnectX
+              Why teams choose HireWise
             </Badge>
             <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl">
               Craft experiences that feel considered.
@@ -262,7 +262,7 @@ const Home: React.FC = () => {
             </div>
             <div className="space-y-4">
               <p className="text-sm text-white/80">
-                ConnectX helps you move fast without the noise. Elegant workflows, thoughtful automation, and
+                HireWise helps you move fast without the noise. Elegant workflows, thoughtful automation, and
                 rich storytelling when it matters most.
               </p>
               <div className="flex items-center gap-3 text-white/80">

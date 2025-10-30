@@ -1,6 +1,6 @@
-# ConnectX
+# HireWise
 
-ConnectX is a full-stack learning management system (LMS) designed for educational institutions. It integrates modern web technologies and AI services to streamline content delivery, communication, and task management.
+HireWise is a full-stack learning management system (LMS) designed for educational institutions. It integrates modern web technologies and AI services to streamline content delivery, communication, and task management.
 
 ## 🧱 Tech Stack
 
@@ -14,7 +14,7 @@ ConnectX is a full-stack learning management system (LMS) designed for education
 ## 📁 Project Structure
 
 ```
-ConnectX/
+HireWise/
 ├── apps/
 │   ├── client/           # React frontend
 │   ├── server/           # Node.js backend
@@ -82,7 +82,7 @@ VITE_CLERK_PUBLISHABLE_KEY=your_key
 
 **apps/server/.env:**
 ```
-DATABASE_URL=mongodb://localhost:27017/connectx
+DATABASE_URL=mongodb://localhost:27017/hirewise
 PORT=5001
 JWT_SECRET=your_jwt_secret
 ```
@@ -213,5 +213,5 @@ This project has been migrated from npm to pnpm with Turborepo. Key changes:
 
 ---
 
-Happy building with ConnectX! 🚀
+Happy building with HireWise! 🚀
 

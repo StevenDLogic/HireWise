@@ -91,7 +91,7 @@ export default function Courses() {
             <Breadcrumb>
               <BreadcrumbList>
                 <BreadcrumbItem className="hidden md:block">
-                  <BreadcrumbLink href="/dashboard">ConnectX</BreadcrumbLink>
+                  <BreadcrumbLink href="/dashboard">HireWise</BreadcrumbLink>
                 </BreadcrumbItem>
                 <BreadcrumbSeparator className="hidden md:block" />
                 <BreadcrumbItem>

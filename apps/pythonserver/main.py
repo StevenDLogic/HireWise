@@ -23,7 +23,7 @@ import os
 
 # Add this at the top with other imports
 # MongoDB connection - initialize once at startup
-mongo_uri = "mongodb+srv://harshjadhavcodes:Q3b11kzsGPMvfihJ@connectx.awqtw.mongodb.net/"
+mongo_uri = "mongodb+srv://harshjadhavcodes:Q3b11kzsGPMvfihJ@hirewise.awqtw.mongodb.net/"
 mongo_client = MongoClient(mongo_uri)
 db = mongo_client["test"]  # Use the database name from your config
 
@@ -33,7 +33,7 @@ load_dotenv()
 # Initialize Flask app
 app = Flask(__name__)
 CORS(app, resources={r"/*": {
-    "origins": ["https://connect-x-povk.vercel.app", "http://localhost:5173"],
+    "origins": ["https://hirewise-povk.vercel.app", "http://localhost:5173"],
     "methods": ["GET", "POST", "OPTIONS"],
     "allow_headers": ["Content-Type", "Authorization"],
     "supports_credentials": True
@@ -166,7 +166,7 @@ Your response should ONLY include the improved description text with no addition
 @app.route("/get-ai-response", methods=["POST"])
 def get_ai_response():
     """
-    Handle AI chat queries with enhanced context awareness of the ConnectX platform data.
+    Handle AI chat queries with enhanced context awareness of the HireWise platform data.
     """
     try:
         print("In the get-ai-response endpoint")
@@ -240,7 +240,7 @@ def get_ai_response():
             context_data['schedule'] = "Schedule information would be retrieved here if available"
         
         # Enhanced system message with educational context
-        system_message = f"""You are ConnectX AI Assistant, a helpful educational AI for a college platform.
+        system_message = f"""You are HireWise AI Assistant, a helpful educational AI for a college platform.
 
 CAPABILITIES:
 - Provide information about courses, assignments, and campus events
@@ -387,7 +387,7 @@ def get_response():
 
         # System message for educational context
         system_message = """
-        You are a helpful educational assistant for the ConnectX platform. Provide concise, 
+        You are a helpful educational assistant for the HireWise platform. Provide concise, 
         informative responses to help teachers and students. Be friendly but professional.
         """
 
@@ -435,6 +435,6 @@ def reset_conversations():
 if __name__ == "__main__":
     port = int(os.getenv("PORT", 6001))
     # Use the Render production URL
-    server_url = os.getenv("SERVER_URL", "https://connectx-python-backend.onrender.com")
+    server_url = os.getenv("SERVER_URL", "https://hirewise-python-backend.onrender.com")
     start_keep_alive(server_url)
     app.run(host="0.0.0.0", port=port, debug=False)  # Set debug=False in production
